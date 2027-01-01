@@ -1,0 +1,2 @@
+ARC M4 development fixture
+Scope: authored synthetic inputs and offline diagnostics only.

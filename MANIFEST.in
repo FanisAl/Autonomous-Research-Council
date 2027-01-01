@@ -1,0 +1,4 @@
+include .gitattributes .gitignore LICENSE
+include scripts/check_packaging.py
+recursive-include src/arc/fixtures *.json *.txt
+global-exclude *.py[cod]

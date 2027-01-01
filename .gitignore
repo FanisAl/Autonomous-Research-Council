@@ -1,5 +1,6 @@
 # Local studies, evidence, and data
 runs/
+arc-exploratory-*/
 research-library/
 evidence/
 logs/
@@ -18,9 +19,12 @@ logs/
 .claude/
 .codex/
 .venv/
+venv/
 __pycache__/
 .pytest_cache/
-*.pyc
+*.py[cod]
+.coverage
+htmlcov/
 build/
 dist/
 *.egg-info/

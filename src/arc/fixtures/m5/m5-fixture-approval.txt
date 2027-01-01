@@ -1,0 +1,2 @@
+ARC M5 test authorization
+Permits running the synthetic fixture only. Grants no scientific, human, provider, or publication approval.
