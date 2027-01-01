@@ -1,0 +1,26 @@
+# Local studies, evidence, and data
+runs/
+research-library/
+evidence/
+logs/
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local host state and development output
+.agents/
+.claude/
+.codex/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+build/
+dist/
+*.egg-info/

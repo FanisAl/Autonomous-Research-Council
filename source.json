@@ -1,0 +1,14 @@
+{
+  "origin": "fixture",
+  "paragraphs": {
+    "box2.dirichlet": {
+      "boundary": {"kind": "Dirichlet", "left": 0, "right": 0},
+      "interior_nodes": 2,
+      "regime": "Positive constant mass in a one-dimensional infinite well with zero interior potential.",
+      "stencil": [-1, 2, -1],
+      "units": "T = H/u, with u = hbar^2/(2*m*a^2) and a = L/3."
+    }
+  },
+  "rights": "Original ARC synthetic development material. Local fixture use.",
+  "version": "box2-source/1"
+}
