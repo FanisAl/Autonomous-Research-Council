@@ -1,0 +1,2 @@
+ARC M5 development fixture
+Scope: local paired evaluation using authored synthetic inputs and scripted judgments.

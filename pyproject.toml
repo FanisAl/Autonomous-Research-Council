@@ -14,7 +14,12 @@ pdf = ["pypdf==6.12.0"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
-include = ["arc"]
+include = ["arc", "arc.*"]
+namespaces = false
 
 [tool.setuptools.package-data]
-arc = ["fixtures/box2/*.json"]
+arc = [
+    "fixtures/box2/*.json",
+    "fixtures/m4/*.txt",
+    "fixtures/m5/*.txt",
+]

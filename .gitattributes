@@ -1,0 +1,3 @@
+# Preserve package resources and Python source bytes across checkouts.
+src/arc/**/*.py text eol=lf
+src/arc/fixtures/** text eol=lf
